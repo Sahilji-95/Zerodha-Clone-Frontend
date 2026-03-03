@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function OpenAccount() {
   return (
     <div className="container p-5 mb-5">
@@ -7,12 +9,13 @@ function OpenAccount() {
           Modern platforms and apps, ₹0 investments, and flat ₹20 intraday and
           F&O trades.
         </p>
-        <button
+        <Link
           className="p-2 fs-5 btn btn-primary"
           style={{ width: "20%", margin: "0 auto" }}
+          to="/signup"
         >
           Sign up for free
-        </button>
+        </Link>
       </div>
     </div>
   );

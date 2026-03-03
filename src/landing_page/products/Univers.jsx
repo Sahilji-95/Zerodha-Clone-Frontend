@@ -1,4 +1,5 @@
 import UniversPart from "./UniversPart";
+import { Link } from "react-router-dom";
 
 function Univers() {
   return (
@@ -7,9 +8,9 @@ function Univers() {
         <div className="col">
           <h4>
             Want to know more about our technology stack? Check out the{" "}
-            <a href="" style={{ textDecoration: "none" }}>
+            <Link to="" style={{ textDecoration: "none" }}>
               Zerodha.tech
-            </a>{" "}
+            </Link>{" "}
             blog.
           </h4>
           <h3 className="mt-5 mb-3">The Zerodha Universe</h3>
@@ -72,12 +73,13 @@ function Univers() {
         </div>
       </div>
       <div className="row text-center mt-5 mb-5">
-        <button
+        <Link
+          to="/signup"
           className="p-2 fs-5 btn btn-primary"
           style={{ width: "20%", margin: "0 auto" }}
         >
           Sign up for free
-        </button>
+        </Link>
       </div>
     </div>
   );

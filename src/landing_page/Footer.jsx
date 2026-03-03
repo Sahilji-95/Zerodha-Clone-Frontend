@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Footer() {
   return (
     <footer style={{ backgroundColor: "rgb(245,245,245)" }}>
@@ -14,65 +16,80 @@ function Footer() {
               All rights reserved.
             </p>
             <div>
-              <a href="/" style={{ textDecoration: "none" }}>
+              <Link
+                to="https://x.com/JiSahil76301"
+                style={{ textDecoration: "none" }}
+              >
                 <i class="fa-brands fa-x-twitter fs-4"></i>
-              </a>
-              <a href="/" style={{ textDecoration: "none" }} className="mx-2">
+              </Link>
+              <Link to="" style={{ textDecoration: "none" }} className="mx-2">
                 <i class="fa-brands fa-square-facebook fs-4"></i>
-              </a>
-              <a href="/" style={{ textDecoration: "none" }} className="mx-2">
+              </Link>
+              <Link
+                to="https://www.instagram.com/sahil.__.ji/"
+                style={{ textDecoration: "none" }}
+                className="mx-2"
+              >
                 <i class="fa-brands fa-instagram fs-4"></i>
-              </a>
-              <a href="/" style={{ textDecoration: "none" }} className="mx-2 ">
+              </Link>
+              <Link
+                to="https://www.linkedin.com/in/sahil-kumar-gautam-2538a6361/"
+                style={{ textDecoration: "none" }}
+                className="mx-2 "
+              >
                 <i class="fa-brands fa-linkedin fs-4 "></i>
-              </a>
-              <a href="/" style={{ textDecoration: "none" }} className="mx-2 ">
+              </Link>
+              <Link
+                to="https://web.telegram.org/k/"
+                style={{ textDecoration: "none" }}
+                className="mx-2 "
+              >
                 <i class="fa-brands fa-telegram fs-4"></i>
-              </a>
+              </Link>
             </div>
           </div>
           <div className="col lh-lg" id="links">
             <h4>Company</h4>
             <p>
-              <a href="">About</a>
+              <Link to="">About</Link>
               <br />
-              <a href="">Product</a>
+              <Link to="">Product</Link>
               <br />
-              <a href="">Pricing</a>
+              <Link to="">Pricing</Link>
               <br />
-              <a href="">Refferal programme</a>
+              <Link to="">Refferal programme</Link>
               <br />
-              <a href="">Careers</a>
+              <Link to="">Careers</Link>
               <br />
-              <a href="">Zerodha.tech</a>
+              <Link to="">Zerodha.tech</Link>
               <br />
-              <a href="">Press media</a>
+              <Link to="">Press media</Link>
               <br />
-              <a href="">Zerodha cares (CRC)</a>
+              <Link to="">Zerodha cares (CRC)</Link>
             </p>
           </div>
           <div className="col lh-lg" id="links">
             <h4>Support</h4>
             <p>
-              <a href="">Contact us</a>
+              <Link to="">Contact us</Link>
               <br />
-              <a href="">Support portal</a>
+              <Link to="">Support portal</Link>
               <br />
-              <a href="">Z-Connect blog</a>
+              <Link to="">Z-Connect blog</Link>
               <br />
-              <a href="">List of charges</a>
+              <Link to="">List of charges</Link>
               <br />
-              <a href="">Downloads & resources</a>
+              <Link to="">Downloads & resources</Link>
               <br />
             </p>
           </div>
           <div className="col lh-lg" id="links">
             <h4>Account</h4>
             <p>
-              <a href="">Open an account </a>
+              <Link to="">Open an account </Link>
               <br />
-              <a href="">Fund transfe</a> <br />
-              <a href="">60 Day challenge</a>
+              <Link to="">Fund transfe</Link> <br />
+              <Link to="">60 Day challenge</Link>
             </p>
           </div>
         </div>

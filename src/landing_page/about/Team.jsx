@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Team() {
   return (
     <>
@@ -9,7 +11,7 @@ function Team() {
           <div className="col  text-center">
             <img
               src="media/images/babu.jpeg"
-              alt="Nithin"
+              alt="asdfgh"
               style={{ borderRadius: "100%", width: "50%" }}
             />
             <p className="pt-4">Vikkee Ji</p>
@@ -28,17 +30,17 @@ function Team() {
             <p className="text-muted">Playing cricket is his zen.</p>
             <p className="text-muted">
               Connect on{" "}
-              <a href="" style={{ textDecoration: "none" }}>
+              <Link to="" style={{ textDecoration: "none" }}>
                 Instagram
-              </a>{" "}
+              </Link>{" "}
               /{" "}
-              <a href="" style={{ textDecoration: "none" }}>
+              <Link to="" style={{ textDecoration: "none" }}>
                 Linkdin
-              </a>
+              </Link>
               /{" "}
-              <a href="" style={{ textDecoration: "none" }}>
+              <Link to="" style={{ textDecoration: "none" }}>
                 Telegram
-              </a>
+              </Link>
             </p>
           </div>
         </div>

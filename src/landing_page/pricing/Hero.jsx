@@ -21,7 +21,7 @@ function Hero() {
         <div className="col-4 text-center mt-5 mb-5">
           <img
             src="media/images/intradayTrades.svg"
-            alt=""
+            alt="hgfd"
             style={{ width: "70%" }}
           />
           <h1 className="fw-light mt-4">Free equity delivery</h1>
@@ -34,7 +34,7 @@ function Hero() {
         <div className="col-4 text-center mt-5 mb-5">
           <img
             src="media/images/pricing0.svg"
-            alt=""
+            alt="kjhg"
             style={{ width: "70%" }}
           />
           <h1 className="fw-light mt-4">Free equity delivery</h1>

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function CreateTicket() {
   return (
     <div className="container p-5 mt-5">
@@ -5,53 +7,53 @@ function CreateTicket() {
         <div className="col lh-lg" id="links">
           <h4>Account Opening</h4>
           <p>
-            <a href="">Online Account Opening</a>
+            <Link to="/signup">Online Account Opening</Link>
             <br />
-            <a href="">Offline Account Opening</a>
+            <Link to="">Offline Account Opening</Link>
             <br />
-            <a href="">Company, Partnership and HUF Account Opening</a>
+            <Link to="">Company, Partnership and HUF Account Opening</Link>
             <br />
-            <a href="">NRI Account Opening</a>
+            <Link to="">NRI Account Opening</Link>
             <br />
-            <a href="">Charges at Zerodha</a>
+            <Link to="">Charges at Zerodha</Link>
             <br />
-            <a href="">Zerodha IDFC FIRST Bank 3-in-1 Account</a>
+            <Link to="">Zerodha IDFC FIRST Bank 3-in-1 Account</Link>
             <br />
-            <a href="">Getting Started</a>
+            <Link to="">Getting Started</Link>
           </p>
         </div>
         <div className="col lh-lg" id="links">
           <h4>Your Zerodha Account (Center Column)</h4>
           <p>
-            <a href="">Login Credentials</a>
+            <Link to="">Login Credentials</Link>
             <br />
-            <a href="">Account Modification and Segment Addition</a>
+            <Link to="">Account Modification and Segment Addition</Link>
             <br />
-            <a href="">DP ID and bank details</a>
+            <Link to="">DP ID and bank details</Link>
             <br />
-            <a href="">Your Profile</a>
+            <Link to="">Your Profile</Link>
             <br />
-            <a href="">Transfer and conversion of shares</a>
+            <Link to="">Transfer and conversion of shares</Link>
           </p>
         </div>
         <div className="col lh-lg" id="links">
           <h4>Your Zerodha Account (Right Column)</h4>
           <p>
-            <a href="">Margin/leverage, Product and Order types</a>
+            <Link to="">Margin/leverage, Product and Order types</Link>
             <br />
-            <a href="">Kite Web and Mobile</a>
+            <Link to="">Kite Web and Mobile</Link>
             <br />
-            <a href="">Trading FAQs</a>
+            <Link to="">Trading FAQs</Link>
             <br />
-            <a href="">Corporate Actions</a>
+            <Link to="">Corporate Actions</Link>
             <br />
-            <a href="">Sentinel</a>
+            <Link to="">Sentinel</Link>
             <br />
-            <a href="">Kite API</a>
+            <Link to="">Kite API</Link>
             <br />
-            <a href="">Pi and other platforms</a>
+            <Link to="">Pi and other platforms</Link>
             <br />
-            <a href="">Stockreports+</a>
+            <Link to="">Stockreports+</Link>
           </p>
         </div>
       </div>
@@ -59,38 +61,38 @@ function CreateTicket() {
         <div className="col lh-lg" id="links">
           <h4>Funds</h4>
           <p>
-            <a href="">Adding Funds</a>
+            <Link to="">Adding Funds</Link>
             <br />
-            <a href="">Fund Withdrawal</a>
+            <Link to="">Fund Withdrawal</Link>
             <br />
-            <a href="">eMandates</a>
+            <Link to="">eMandates</Link>
             <br />
-            <a href="">Adding Bank Accounts</a>
+            <Link to="">Adding Bank Accounts</Link>
           </p>
         </div>
         <div className="col lh-lg" id="links">
           <h4>Console</h4>
           <p>
-            <a href="">Reports</a>
+            <Link to="">Reports</Link>
             <br />
-            <a href="">Ledger</a>
+            <Link to="">Ledger</Link>
             <br />
-            <a href="">Portfolio</a>
+            <Link to="">Portfolio</Link>
             <br />
-            <a href="">60 Day Challenge</a>
+            <Link to="">60 Day Challenge</Link>
             <br />
           </p>
         </div>
         <div className="col lh-lg" id="links">
           <h4>Coin</h4>
           <p>
-            <a href="">Understanding Mutual Funds</a>
+            <Link to="">Understanding Mutual Funds</Link>
             <br />
-            <a href="">About Coin</a>
+            <Link to="">About Coin</Link>
             <br />
-            <a href="">Buying and Selling through Coin</a>
+            <Link to="">Buying and Selling through Coin</Link>
             <br />
-            <a href="">Starting an SIP</a>
+            <Link to="">Starting an SIP</Link>
           </p>
         </div>
       </div>

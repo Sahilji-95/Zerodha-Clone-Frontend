@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function RighSection({ imageUrl, productName, productDisc, learnMore }) {
   return (
     <div className="container p-5">
@@ -8,13 +10,13 @@ function RighSection({ imageUrl, productName, productDisc, learnMore }) {
         >
           <h1>{productName}</h1>
           <p className="text-muted lh-lg mt-5">{productDisc}</p>
-          <a href={learnMore} style={{ textDecoration: "none" }}>
+          <Link to={learnMore} style={{ textDecoration: "none" }}>
             Learn More <i class="fa-solid fa-arrow-right"></i>
-          </a>
+          </Link>
         </div>
         <div className="col-1"></div>
         <div className="col-6 text-center">
-          <img src={imageUrl} />
+          <img src={imageUrl} alt="Product" />
         </div>
       </div>
     </div>

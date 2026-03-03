@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function State() {
   return (
     <>
@@ -41,16 +43,20 @@ function State() {
           <div className="col-6">
             <img
               src="/media/images/ecosystem.png"
-              alt="Ecosystem Image"
+              alt="Ecosystem"
               style={{ width: "90%" }}
             />
             <div className="text-center">
-              <a href="/" style={{ textDecoration: "none" }} className="mx-5">
+              <Link
+                to="/products"
+                style={{ textDecoration: "none" }}
+                className="mx-5"
+              >
                 Explore our products <i class="fa-solid fa-arrow-right"></i>
-              </a>
-              <a href="/" style={{ textDecoration: "none" }}>
+              </Link>
+              <Link to="/" style={{ textDecoration: "none" }}>
                 Try Kite demo <i class="fa-solid fa-arrow-right"></i>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

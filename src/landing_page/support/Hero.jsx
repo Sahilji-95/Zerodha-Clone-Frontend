@@ -1,9 +1,11 @@
+import { Link } from "react-router-dom";
+
 function Hero() {
   return (
     <section className="container-fluid " id="supportHero">
       <div className="p-5" id="supportWrappers">
         <h4>Support Portal</h4>
-        <a href="">Track ticket</a>
+        <Link to="">Track ticket</Link>
       </div>
       <div className="row mb-5" id="supportWrappers">
         <div className="col-5">
@@ -16,21 +18,21 @@ function Hero() {
             className="inputBox"
           />{" "}
           <br />
-          <a href="">Track Account</a>
-          <a href="">Opening track segment</a>
-          <a href="">Activation inatrady</a>
-          <a href="">Margin kite</a>
-          <a href="">User manual</a>
+          <Link to="">Track Account</Link>
+          <Link to="">Opening track segment</Link>
+          <Link to="">Activation inatrady</Link>
+          <Link to="">Margin kite</Link>
+          <Link to="">User manual</Link>
         </div>
         <div className="col-2"></div>
         <div className="col-5">
           <h3 className="fs-3">Featured </h3>
           <ol>
             <li>
-              <a href="">Current Takeovers and Delisting - January 2024</a>
+              <Link to="">Current Takeovers and Delisting - January 2024</Link>
             </li>
             <li>
-              <a href="">Latest Intraday leverage - MSI & CO</a>
+              <Link to="">Latest Intraday leverage - MSI & CO</Link>
             </li>
           </ol>
         </div>

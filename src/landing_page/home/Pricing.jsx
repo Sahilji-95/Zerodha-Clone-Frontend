@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Pricing() {
   return (
     <>
@@ -9,27 +11,24 @@ function Pricing() {
               We pioneered the concept of discount broking and price
               transparency in India. Flat fees and no hidden charges.
             </p>
-            <a href="/" style={{ textDecoration: "none" }}>
+            <Link to="/pricing" style={{ textDecoration: "none" }}>
               See pricing <i class="fa-solid fa-arrow-right"></i>
-            </a>
+            </Link>
           </div>
           <div className="col-6 d-flex justify-content-center">
             <div className="row">
               <div className="col">
-                <img src="/media/images/pricing0.svg" alt="Pricing Image" />
+                <img src="/media/images/pricing0.svg" alt="Pricing" />
                 <p className="text-muted">Free account opening</p>
               </div>
               <div className="col">
-                <img src="/media/images/pricing0.svg" alt="Pricing Image" />
+                <img src="/media/images/pricing0.svg" alt="Pricing" />
                 <p className="text-muted">
                   Free equity delivery and direct mutual funds
                 </p>
               </div>
               <div className="col">
-                <img
-                  src="/media/images/intradayTrades.svg"
-                  alt="Pricing Image"
-                />
+                <img src="/media/images/intradayTrades.svg" alt="Pricing" />
                 <p className="text-muted">Intraday and F&O</p>
               </div>
             </div>

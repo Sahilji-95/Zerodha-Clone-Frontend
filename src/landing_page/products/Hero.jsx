@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function Hero() {
   return (
     <>
@@ -11,9 +13,9 @@ function Hero() {
             <p className="text-muted">
               {" "}
               Check out our{" "}
-              <a href="/" style={{ textDecoration: "none" }}>
+              <Link to="/" style={{ textDecoration: "none" }}>
                 investment offerings <i class="fa-solid fa-arrow-right"></i>
-              </a>
+              </Link>
             </p>
           </div>
         </div>
