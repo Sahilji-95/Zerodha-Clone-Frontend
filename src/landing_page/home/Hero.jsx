@@ -1,6 +1,7 @@
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 function Hero() {
+  const navigate = useNavigate();
   return (
     <div className="container p-5 mb-5">
       <div className="row text-center">
@@ -10,13 +11,13 @@ function Hero() {
           Online platform to invest in stocks, derivatives, mutual funds, ETFs,
           bonds, and more.{" "}
         </p>
-        <Link
+        <button
           className="p-2 fs-5 btn btn-primary"
           style={{ width: "20%", margin: "0 auto" }}
-          to="/signup"
+          onClick={() => navigate("/signup")}
         >
           Sign up for free
-        </Link>
+        </button>
       </div>
     </div>
   );

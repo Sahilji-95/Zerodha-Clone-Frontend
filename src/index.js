@@ -14,6 +14,10 @@ import NavBar from "./landing_page/NavBar";
 import Footer from "./landing_page/Footer";
 import NotFound from "./landing_page/NotFound";
 
+import axios from "axios";
+
+axios.defaults.withCredentials = true;
+
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <BrowserRouter>

@@ -51,11 +51,11 @@ function Footer() {
           <div className="col lh-lg" id="links">
             <h4>Company</h4>
             <p>
-              <Link to="">About</Link>
+              <Link to="/about">About</Link>
               <br />
-              <Link to="">Product</Link>
+              <Link to="/products">Product</Link>
               <br />
-              <Link to="">Pricing</Link>
+              <Link to="/pricing">Pricing</Link>
               <br />
               <Link to="">Refferal programme</Link>
               <br />
@@ -71,9 +71,9 @@ function Footer() {
           <div className="col lh-lg" id="links">
             <h4>Support</h4>
             <p>
-              <Link to="">Contact us</Link>
+              <Link to="/support">Contact us</Link>
               <br />
-              <Link to="">Support portal</Link>
+              <Link to="/support">Support portal</Link>
               <br />
               <Link to="">Z-Connect blog</Link>
               <br />
@@ -86,7 +86,7 @@ function Footer() {
           <div className="col lh-lg" id="links">
             <h4>Account</h4>
             <p>
-              <Link to="">Open an account </Link>
+              <Link to="/signup">Open an account </Link>
               <br />
               <Link to="">Fund transfe</Link> <br />
               <Link to="">60 Day challenge</Link>
