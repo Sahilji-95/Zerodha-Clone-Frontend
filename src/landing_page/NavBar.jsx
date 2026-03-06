@@ -55,11 +55,6 @@ function NavBar() {
                     Support
                   </Link>
                 </li>
-                <li className="nav-item">
-                  <Link className="nav-link" to="/">
-                    <i className="fa-solid fa-bars"></i>
-                  </Link>
-                </li>
               </ul>
             </div>
           </div>
