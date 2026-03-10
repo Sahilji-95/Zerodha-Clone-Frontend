@@ -16,34 +16,19 @@ function Footer() {
               All rights reserved.
             </p>
             <div>
-              <Link
-                to="https://x.com/JiSahil76301"
-                style={{ textDecoration: "none" }}
-              >
+              <Link to="" style={{ textDecoration: "none" }}>
                 <i class="fa-brands fa-x-twitter fs-4"></i>
               </Link>
               <Link to="" style={{ textDecoration: "none" }} className="mx-2">
                 <i class="fa-brands fa-square-facebook fs-4"></i>
               </Link>
-              <Link
-                to="https://www.instagram.com/sahil.__.ji/"
-                style={{ textDecoration: "none" }}
-                className="mx-2"
-              >
+              <Link to="" style={{ textDecoration: "none" }} className="mx-2">
                 <i class="fa-brands fa-instagram fs-4"></i>
               </Link>
-              <Link
-                to="https://www.linkedin.com/in/sahil-kumar-gautam-2538a6361/"
-                style={{ textDecoration: "none" }}
-                className="mx-2 "
-              >
+              <Link to="" style={{ textDecoration: "none" }} className="mx-2 ">
                 <i class="fa-brands fa-linkedin fs-4 "></i>
               </Link>
-              <Link
-                to="https://web.telegram.org/k/"
-                style={{ textDecoration: "none" }}
-                className="mx-2 "
-              >
+              <Link to="" style={{ textDecoration: "none" }} className="mx-2 ">
                 <i class="fa-brands fa-telegram fs-4"></i>
               </Link>
             </div>

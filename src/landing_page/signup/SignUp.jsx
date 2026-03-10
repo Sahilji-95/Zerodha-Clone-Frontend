@@ -22,7 +22,7 @@ function SignUp() {
 
     try {
       const res = await axios.post(
-        "http://localhost:3002/auth/signup",
+        "http://localhost:3002/user/signup",
         formData,
         {
           withCredentials: true,
